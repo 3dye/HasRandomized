@@ -1,4 +1,4 @@
-# MecuryTrade_KOR_forPersonalMemory
+# coderesources
 
 This repository accompanies the book **Getting Started with Natural Language Processing** available [here](https://www.manning.com/books/getting-started-with-natural-language-processing?query=natural). You can use the coupon code "slkochmar" to get a 42% discount.
 
